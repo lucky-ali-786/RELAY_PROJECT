@@ -9,22 +9,22 @@
 [![Ollama](https://img.shields.io/badge/Ollama-Llama_3.2-111113?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
-Relay is a cold-emailing tool built for reaching founders at Indian startups. Inspired by the workflow of [Mapped](https://mpped.com) but designed from scratch with a minimal dark UI and a local-first backend, it lets you upload a CV, pull out structured profile facts, find Indian founders you actually have something in common with, draft short personalized emails using a local LLM (`Ollama`), schedule follow-ups, and track replies—all in one Docker command with **$0 in paid API keys**.
+Relay is a cold-emailing tool built for reaching founders at Indian startups. Inspired by the workflow of [Mapped](https://mpped.com) and designed from scratch with a minimal dark UI and a local-first backend, it lets you upload a CV, extract structured profile facts, find Indian founders you genuinely have something in common with, draft short personalized emails using a local LLM (`Ollama`), schedule follow-ups, and track replies with **$0 in paid API keys**.
 
-> **Links:** [Methodology Doc (Google Doc)](ADD_YOUR_GOOGLE_DOC_LINK_HERE) · [Live Demo (Optional)](ADD_YOUR_HOSTED_LINK_OR_REMOVE)
+> **Methodology Doc:** [Read the Full Methodology Document (Google Drive)](https://drive.google.com/file/d/1hQ3VC10OG79bRT7DpdW7lNjddOfVkrVj/view?usp=drive_link)
 
 ---
 
 ## Core Engineering Highlights
 
-- **Local Open-Weight AI (`Ollama` + Graceful Fallback):** Runs `llama3.2:3b` locally inside Docker (`ollama` + an auto-pulling `ollama-init` container) for CV fact extraction and email drafting. If the model is still downloading on first boot, a deterministic fallback takes over so the app never breaks.
-- **Hybrid Matching (`60% Hard Facts + 40% Semantic`):** Pure vector search tends to match people on generic buzzwords. Relay weights concrete shared ground first—same college, overlapping tech stack, live open roles, and city—then blends in cosine similarity so every match has a real opening hook.
-- **Async Queues & Dead Letter Queue (`BullMQ`):** Moves CV parsing (`cv-parse-queue`), LLM drafting (`email-draft-queue`), sending (`email-send-queue`), and delayed follow-ups (`followup-send-queue`) to a standalone worker backed by Docker Redis. Jobs that fail after 3 exponential-backoff attempts land in `email-dlq` and can be replayed with one click from the tracker.
-- **Auto-Cancelling Follow-Ups:** Users can toggle a 3-, 5-, or 7-day follow-up right inside the composer. Before the delayed job fires, the worker re-checks MongoDB—if the thread was already marked `REPLIED` or `MEETING`, it cancels the follow-up automatically.
-- **Hard `SAFE_MODE` Lock:** `SAFE_MODE=true` is enforced by default in the email worker so real founders are never emailed during testing. Every outbound email and follow-up redirects to `TEST_RECIPIENT_EMAIL` (or your own account email) with `[TEST - Intended for: founder@startup.in]` added to the subject.
-- **ToS-Safe Startup Database & Live Roles:** Combines a curated Indian startup seed list with public `yc-oss/api` data, read-only public ATS JSON endpoints (Greenhouse, Lever, Ashby) for live open roles, and Node's built-in `dns.promises.resolveMx` for domain MX checks—no unauthorized scraping.
-- **Security & Easy Access:** Supports Google OAuth 2.0 (`AES-256-GCM` encrypted tokens in MongoDB + `HttpOnly`, `SameSite=Lax` JWT cookies) alongside a 1-click **Demo User** login. Includes `sanitize-html` on the backend, `DOMPurify` on the frontend, Helmet CSP headers, tiered `express-rate-limit` windows, `%PDF` magic-byte upload checks, and `trust proxy` for Cloudflare.
-- **Beyond Mapped:** Built in plain JavaScript with Tailwind CSS, Phosphor Icons (`@phosphor-icons/react`), and Lenis smooth scroll—adding clickable fact-grounding chips, a live word-count and spam-word linter, quick tone switching (`Direct`, `Warm`, `Brief`), and CSV export.
+- **Local Open-Weight AI (`Ollama` + Graceful Fallback):** Runs `llama3.2:3b` locally inside Docker (`ollama` + an auto-pulling `ollama-init` container) for CV fact extraction and email drafting. If the model is still downloading on first boot, a deterministic fallback takes over so the app stays usable.
+- **Hybrid Matching (`60% Hard Facts + 40% Semantic`):** Pure vector search tends to match people on generic buzzwords. Relay weights concrete shared ground first (same college, overlapping tech stack, live open roles, and city), then blends in cosine similarity so every match has a real opening hook.
+- **Async Queues & Dead Letter Queue (`BullMQ`):** Moves CV parsing (`cv-parse-queue`), LLM drafting (`email-draft-queue`), sending (`email-send-queue`), and delayed follow-ups (`followup-send-queue`) to a standalone worker (`backend/src/worker.js`) backed by Docker Redis. Jobs that fail after 3 exponential-backoff attempts land in `email-dlq` and can be replayed with one click from the tracker.
+- **Auto-Cancelling Follow-Ups:** Users can toggle a 3-, 5-, or 7-day follow-up right inside the composer. Before the delayed job fires, the worker re-checks MongoDB. If the thread was already marked `REPLIED` or `MEETING`, it cancels the follow-up automatically.
+- **Hard `SAFE_MODE` Lock:** `SAFE_MODE=true` is enforced by default in the email worker so real founders are not emailed during testing. Every outbound email and follow-up redirects to `TEST_RECIPIENT_EMAIL` (or your own account email) with `[TEST - Intended for: founder@startup.in]` added to the subject.
+- **ToS-Safe Startup Database & Live Roles:** Combines a curated Indian startup seed list with public `yc-oss/api` data, read-only public ATS JSON endpoints (Greenhouse, Lever, Ashby) for live open roles, and Node's built-in `dns.promises.resolveMx` for domain MX checks without unauthorized scraping.
+- **Security & Easy Access:** Supports Google OAuth 2.0 (`AES-256-GCM` encrypted tokens in MongoDB + `HttpOnly`, `SameSite=Lax` JWT cookies) alongside a 1-click **Demo User** login. Includes `sanitize-html` on the backend, `DOMPurify` on the frontend, Helmet CSP headers, IPv6-safe `express-rate-limit` windows (`ipKeyGenerator`), `%PDF` magic-byte upload checks, and `trust proxy` support.
+- **Beyond Mapped:** Built with React, Tailwind CSS, Phosphor Icons (`@phosphor-icons/react`), and Lenis smooth scroll, adding clickable fact-grounding chips, a live word-count and spam-word linter, quick tone switching (`Direct`, `Warm`, `Brief`), and CSV export.
 
 ---
 
@@ -32,24 +32,24 @@ Relay is a cold-emailing tool built for reaching founders at Indian startups. In
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                 REACT CLIENT (Vite + Tailwind + Lenis + serve:3000)          │
-│  • 5 Core Views: Profile/CV → Discover → Founder Drawer → Drafts → Tracker   │
+│                REACT CLIENT (frontend/ · Vite Dev Server :5173)              │
+│  • 5 Core Views: Profile/CV -> Discover -> Founder Drawer -> Drafts -> Track │
 │  • DOMPurify preview sanitization, live word/spam linter, Phosphor Icons     │
-│  • Direct CORS requests (withCredentials: true) — no Nginx proxy needed      │
+│  • Direct CORS requests (withCredentials: true) to http://localhost:5000     │
 └──────────────────────────────────┬───────────────────────────────────────────┘
-                                   │ HTTPS / REST (Cloudflare WAF Ready)
+                                   │ HTTP / REST
                                    ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                     EXPRESS.JS API SERVER (Node.js :5000)                    │
-│  • Helmet CSP, trust proxy, tiered express-rate-limit (in-memory store)      │
+│              EXPRESS.JS API SERVER (backend/src/index.js · :5000)            │
+│  • Helmet CSP, trust proxy, IPv6-safe express-rate-limit (ipKeyGenerator)    │
 │  • Google OAuth 2.0 (AES-256-GCM token encryption) + 1-Click Demo Auth       │
 │  • Multer PDF filter (%PDF magic bytes, 2MB cap) + sanitize-html XSS guard   │
 │  • Hybrid Matcher (60% hard-fact overlap + 40% cosine similarity)            │
 └──────────────┬───────────────────────────────────────┬───────────────────────┘
-               │ Mongoose ODM                          │ Enqueues Jobs
+               │ Mongoose ODM (127.0.0.1:27017)        │ Enqueues Jobs (127.0.0.1:6379)
                ▼                                       ▼
 ┌──────────────────────────────┐        ┌──────────────────────────────────────┐
-│         MONGODB 7            │        │       DOCKER REDIS 7 + BULLMQ        │
+│     DOCKER: MONGODB 7        │        │     DOCKER: REDIS 7 + BULLMQ         │
 │  • users (encrypted tokens,  │        │  • cv-parse-queue                    │
 │    fact chips, embeddings)   │        │  • email-draft-queue (concurrency 2) │
 │  • startups (MX, openRoles)  │        │  • email-send-queue (3x exp backoff) │
@@ -60,11 +60,11 @@ Relay is a cold-emailing tool built for reaching founders at Indian startups. In
                └───────────────────┬───────────────────────┘
                                    ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                 STANDALONE BULLMQ WORKER (server/src/worker.js)              │
-│  1. Calls local Ollama (:11434, llama3.2:3b) for CV facts & grounded drafts  │
-│  2. Enforces SAFE_MODE=true → routes Nodemailer (SMTP/Ethereal) to self only │
+│               STANDALONE BULLMQ WORKER (backend/src/worker.js)               │
+│  1. Calls Docker Ollama (127.0.0.1:11434, llama3.2:3b) for CV & drafts       │
+│  2. Enforces SAFE_MODE=true -> routes Nodemailer (SMTP/Ethereal) to self     │
 │  3. Auto-schedules delayed follow-up; aborts cleanly if status == REPLIED    │
-│  4. Captures terminal failures → pushes payload/stack to email-dlq           │
+│  4. Captures terminal failures -> pushes payload/stack to email-dlq          │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -91,18 +91,18 @@ To keep cold emails specific and prevent the LLM from inventing fake connections
    - Tech stack, domain, and project overlap with founder focus & open roles (`+22`)
    - Same city / hub (`+10`)
 2. **Semantic Similarity (40% weight):**
-   - Cosine similarity between the user profile vector and founder/startup vector computed directly in Node.js (runs in under 5 ms for 50–100 curated profiles, avoiding a separate vector DB at prototype scale; ready to migrate to MongoDB Atlas Vector Search or Qdrant past ~10k profiles).
+   - Cosine similarity between the user profile vector and founder/startup vector computed directly in Node.js (runs in under 5 ms for 45 to 100 curated profiles, avoiding a separate vector DB at prototype scale; ready to migrate to MongoDB Atlas Vector Search or Qdrant past ~10k profiles).
 
-Every match outputs a concrete `matchReasons[]` list. When drafting, Ollama runs at low temperature (`0.3`) and is prompted to stick strictly to the user's Fact Chips, the founder's bio, and `matchReasons[]`, keeping emails short (~65–105 words).
+Every match outputs a concrete `matchReasons[]` list. When drafting, Ollama runs at low temperature (`0.3`) and is prompted to stick strictly to the user's Fact Chips, the founder's bio, and `matchReasons[]`, keeping emails short (~65 to 105 words).
 
 ---
 
 ## Indian Startup Database & Founder Email Waterfall
 
 ### How the Data Is Sourced
-- **Curated Seed (`server/src/data/indianStartupsSeed.json`):** Hand-picked Indian startups across AI, DevTools, FinTech, SaaS, and Consumer with public founder profiles.
-- **Free Enrichment (`server/scripts/seedStartups.js`):**
-  - Pulls public Y Combinator India metadata from `yc-oss/api` (`https://yc-oss.github.io/api/companies/all.json`).
+- **Curated Seed (`backend/src/data/indianStartupsSeed.json`):** Hand-picked Indian startups across AI, DevTools, FinTech, SaaS, and Consumer with public founder profiles.
+- **Free Enrichment (`backend/scripts/seedStartups.js`):**
+  - Cross-checks public Y Combinator India metadata from `yc-oss/api` (`https://yc-oss.github.io/api/companies/all.json`).
   - Fetches live open roles from public read-only career JSON endpoints (Greenhouse, Lever, Ashby) without scraping restricted sites.
   - Runs `dns.promises.resolveMx(domain)` in Node.js to confirm the domain accepts mail and detect Google Workspace / Microsoft 365.
 
@@ -112,15 +112,15 @@ Paying an enrichment API for every founder gets expensive fast, and raw Port-25 
 1. **Public Check & Pattern Generation (`$0`):** Check public company pages respecting `robots.txt`; generate standard startup patterns (`first@domain`, `first.last@domain`, `f.last@domain`).
 2. **DNS MX Pre-Filter (`$0`):** Run `dns.resolveMx` in Node.js to drop dead or invalid domains before spending anything.
 3. **Bulk Verification & Catch-Alls:** Verify candidate patterns via bulk verifiers (e.g., MillionVerifier) and resolve catch-all Google Workspace domains via specialist tools (e.g., BounceBan).
-4. **Paid Fallback (Misses Only):** Query paid finders (e.g., Hunter.io) only for the ~30–40% of founders not resolved in stages 1–3.
+4. **Paid Fallback (Misses Only):** Query paid finders (e.g., Hunter.io) only for the ~30 to 40% of founders not resolved in stages 1 to 3.
 
 ### Estimated Cost per 1,000 Founders
 *Modeled from late-2026 published pricing, assuming ~35% of startup domains are catch-all or non-standard and need fallback lookup:*
 
 | Approach | Est. Cost / 1,000 Founders | Breakdown |
 | :--- | :--- | :--- |
-| **Naive (Paid Finder + Verifier for All)** | **~$25 – $61** | Paid search + verification across all 1,000 contacts |
-| **4-Stage Waterfall (Recommended)** | **~$11 – $20** | Stages 1–2: `$0` · Bulk Verify: `~$3–$8` · Fallback (~35%): `~$8–$12` |
+| **Naive (Paid Finder + Verifier for All)** | **~$25 to $61** | Paid search + verification across all 1,000 contacts |
+| **4-Stage Waterfall (Recommended)** | **~$11 to $20** | Stages 1 to 2: `$0` · Bulk Verify: `~$3 to $8` · Fallback (~35%): `~$8 to $12` |
 | **Assignment Prototype (Curated Sample)** | **$0** | Node.js `dns.resolveMx` + pattern inference + free-tier sample checks |
 
 ---
@@ -129,12 +129,12 @@ Paying an enrichment API for every founder gets expensive fast, and raw Port-25 
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | React 19, Vite (Plain JS), Tailwind CSS, `@phosphor-icons/react`, `lenis`, `dompurify`, Axios, React Router, `serve` |
-| **Backend API** | Node.js 22 (ESM, Plain JS), Express.js, Mongoose, Zod, `pdf-parse`, Multer, Helmet, `express-rate-limit`, `sanitize-html` |
+| **Frontend** | React 19, Vite, Tailwind CSS, `@phosphor-icons/react`, `lenis`, `dompurify`, Axios, React Router |
+| **Backend API** | Node.js 22 (ESM), Express.js, Mongoose, `pdf-parse`, Multer, Helmet, `express-rate-limit`, `sanitize-html` |
 | **Auth & Security** | Google OAuth 2.0, `HttpOnly` JWT Cookies, Node `crypto` (`AES-256-GCM` token encryption), Cloudflare-ready `trust proxy` |
 | **Queues & Mail** | Docker Redis 7, BullMQ (`cv-parse`, `email-draft`, `email-send`, `followup-send`, `email-dlq`), Nodemailer (SMTP / Ethereal) |
-| **AI & Matching** | Local Ollama (`llama3.2:3b`), Hybrid hard-fact + cosine similarity scorer, deterministic zero-key fallback |
-| **Containers** | Multi-stage `node:22-alpine` Dockerfiles (non-root `USER node`), Docker Compose (7 services, no Nginx) |
+| **AI & Matching** | Docker Ollama (`llama3.2:3b`), Hybrid hard-fact + cosine similarity scorer, deterministic zero-key fallback |
+| **Infrastructure** | Docker Compose for backing services (`mongo`, `redis`, `ollama`, `ollama-init`) + standalone local Node.js & Vite processes |
 
 ---
 
@@ -142,103 +142,155 @@ Paying an enrichment API for every founder gets expensive fast, and raw Port-25 
 
 ```text
 relay-outreach/
-├── client/
-│   ├── Dockerfile              # 2-stage node:22-alpine build served via `serve` (:3000)
+├── backend/
+│   ├── scripts/
+│   │   └── seedStartups.js     # Curated + yc-oss + ATS roles + DNS MX seeder
+│   ├── src/
+│   │   ├── config/             # Env loader, MongoDB, Redis & repository helpers
+│   │   ├── data/               # indianStartupsSeed.json
+│   │   ├── middleware/         # Helmet CSP, CORS, IPv6 rate-limit, XSS & JWT auth
+│   │   ├── models/             # User, Startup, Founder, Outreach schemas
+│   │   ├── queues/             # BullMQ queues & Dead Letter Queue definitions
+│   │   ├── routes/             # Auth, Profile, Discover/Match, Outreach routes
+│   │   ├── services/           # Ollama llmService, matchingService, emailService
+│   │   ├── index.js            # Express API server entrypoint (:5000)
+│   │   └── worker.js           # Standalone BullMQ consumer & DLQ handler
+│   └── package.json
+├── frontend/
 │   ├── index.html              # Plus Jakarta Sans + JetBrains Mono fonts
 │   ├── src/
 │   │   ├── components/         # Layout rail, FounderDrawer, DraftEditor, Linter
 │   │   ├── pages/              # Login, Profile, Discover, Drafts, Outreach
 │   │   └── services/           # Axios client (VITE_API_URL + withCredentials)
 │   └── package.json
-├── server/
-│   ├── Dockerfile              # Multi-stage node:22-alpine (non-root USER node)
-│   ├── scripts/
-│   │   └── seedStartups.js     # Curated + yc-oss + ATS roles + DNS MX seeder
-│   ├── src/
-│   │   ├── config/             # MongoDB & Docker Redis (BullMQ) connections
-│   │   ├── data/               # indianStartupsSeed.json
-│   │   ├── middleware/         # Helmet, CORS, express-rate-limit, XSS & JWT auth
-│   │   ├── models/             # User, Startup, Founder, Outreach schemas
-│   │   ├── queues/             # BullMQ queues & Dead Letter Queue definitions
-│   │   ├── routes/             # Auth, Profile, Discover/Match, Outreach routes
-│   │   ├── services/           # Ollama llmService, matchingService, emailService
-│   │   ├── index.js            # Express API entrypoint (:5000)
-│   │   └── worker.js           # Standalone BullMQ consumer & DLQ handler
-│   └── package.json
-├── docker-compose.yml          # One-command stack (client, api, worker, mongo, redis, ollama)
-└── .env.example                # Documented template (no committed secrets)
+├── docker-compose.yml          # Docker containers for mongo, redis, ollama & ollama-init
+├── vite.config.js
+├── tsconfig.json
+├── metadata.json
+├── bun.lock
+└── README.md
 ```
 
 ---
 
-## Getting Started
+## Getting Started (Local Dev + Docker Infrastructure)
+
+Relay runs its backing infrastructure (**MongoDB 7**, **Redis 7**, and **Ollama**) inside Docker while running the **Backend API**, **BullMQ Worker**, and **Vite Frontend** directly on your local machine for fast iteration and easy log inspection.
 
 ### Prerequisites
 
-- **Docker** & **Docker Compose** (`v2+`)
-- ~6–8 GB free RAM recommended for running `llama3.2:3b` locally inside Ollama
+- **Node.js 22+** and **npm** (or **Bun**)
+- **Docker Desktop** & **Docker Compose** (`v2+`)
+- ~6 to 8 GB free RAM recommended for running `llama3.2:3b` locally inside Ollama
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/lucky-ali-786/relay-outreach.git
+git clone [https://github.com/lucky-ali-786/relay-outreach.git](https://github.com/lucky-ali-786/relay-outreach.git)
 cd relay-outreach
 ```
 
 ### 2. Configure Environment Variables
 
-```bash
-cp .env.example .env
-```
-
-Everything works out of the box with **zero API keys** (Demo User mode + local Ollama + Ethereal preview URLs printed in worker logs). Add Google OAuth or Gmail SMTP in `.env` only if you want real Google Sign-In or real inbox delivery:
+Create `backend/.env` (pointing to `127.0.0.1` so your local Node processes connect to the Docker containers):
 
 ```env
-# App URLs
-CLIENT_URL=http://localhost:3000
-APP_URL=http://localhost:3000
-VITE_API_URL=http://localhost:5000
-
-# Local Docker Infrastructure (defaults work automatically in Compose)
-MONGODB_URI=mongodb://mongo:27017/relay
-REDIS_URL=redis://redis:6379
-OLLAMA_BASE_URL=http://ollama:11434
-OLLAMA_MODEL=llama3.2:3b
-
-# Security Secrets (generate fresh random values before deploying)
-JWT_SECRET=replace_with_random_32_plus_char_secret
-TOKEN_ENCRYPTION_KEY=replace_with_64_hex_char_32_byte_key
+NODE_ENV="development"
+PORT="5000"
+API_URL="http://localhost:5000"
+CLIENT_URL="http://localhost:5173"
 
 # Safety Lock (KEEP TRUE during evaluation)
-SAFE_MODE=true
-TEST_RECIPIENT_EMAIL=your_email@gmail.com
-DEMO_FAST_FOLLOWUP=true
+SAFE_MODE="true"
+TEST_RECIPIENT_EMAIL="your_email@gmail.com"
+DEMO_FAST_FOLLOWUP="true"
+
+# Docker Services Exposed on Host Ports
+MONGODB_URI="mongodb://127.0.0.1:27017/relay"
+REDIS_URL="redis://127.0.0.1:6379"
+OLLAMA_BASE_URL="[http://127.0.0.1:11434](http://127.0.0.1:11434)"
+OLLAMA_MODEL="llama3.2:3b"
+
+# Security Secrets (replace with fresh random values)
+JWT_SECRET="replace_with_random_32_plus_char_secret"
+TOKEN_ENCRYPTION_KEY="replace_with_64_hex_char_32_byte_key"
 
 # Optional: Google OAuth 2.0 (leave blank to use 1-click Demo User)
-GOOGLE_CLIENT_ID=
-GOOGLE_CLIENT_SECRET=
+GOOGLE_CLIENT_ID=""
+GOOGLE_CLIENT_SECRET=""
 
 # Optional: Real Inbox Test Sending via Gmail App Password
-# Leave blank to auto-use Ethereal preview URLs in worker logs
-SMTP_HOST=smtp.gmail.com
-SMTP_PORT=587
-SMTP_USER=
-SMTP_PASS=
+# Leave SMTP_HOST/USER/PASS blank to auto-use Ethereal preview URLs in worker logs
+SMTP_HOST="smtp.gmail.com"
+SMTP_PORT="587"
+SMTP_USER=""
+SMTP_PASS=""
 SMTP_FROM="Relay <your_email@gmail.com>"
 ```
 
-### 3. Launch the Stack
+Create `frontend/.env`:
 
-```bash
-docker compose up --build
+```env
+VITE_API_URL="http://localhost:5000"
 ```
 
-On first boot:
-- `ollama-init` waits for `ollama` to become healthy and pulls `llama3.2:3b` into the persistent `ollama_data` volume.
-- `api` seeds the Indian startup & founder database automatically if MongoDB is empty.
-- Open **`http://localhost:3000`** and click **Continue as Demo User** (or **Continue with Google**).
+### 3. Start MongoDB, Redis, and Ollama via Docker
 
-*(If you left SMTP blank, run `docker compose logs -f worker` to grab the clickable Ethereal preview link for each test send.)*
+From the project root (make sure Docker Desktop is running):
+
+```bash
+docker compose up -d mongo redis ollama ollama-init
+```
+
+On first boot, wait for `ollama-init` to finish pulling `llama3.2:3b`:
+
+```bash
+docker compose logs -f ollama-init
+```
+
+Press `Ctrl+C` once the logs report the model is ready. Run `docker compose ps` to confirm `mongo` (`27017:27017`), `redis` (`6379:6379`), and `ollama` (`11434:11434`) are running.
+
+### 4. Install Dependencies
+
+```bash
+cd backend && npm install
+cd ../frontend && npm install
+```
+
+### 5. Run Backend API, BullMQ Worker, and Frontend (3 Terminals)
+
+Open three terminals from the project root:
+
+**Terminal 1: Backend API Server (`http://localhost:5000`)**
+```bash
+cd backend
+node src/index.js
+```
+*(On first boot, the server connects to MongoDB and Redis and seeds the 45 Indian startups and founders automatically.)*
+
+**Terminal 2: Standalone BullMQ Worker**
+```bash
+cd backend
+node src/worker.js
+```
+
+**Terminal 3: Frontend Dev Server (`http://localhost:5173`)**
+```bash
+cd frontend
+npm run dev
+```
+
+### 6. Verify Everything Is Running
+
+- Open **`http://localhost:5000/api/health`** and verify `"ok": true`, `"storage": "mongodb"`, and `"queue": "redis"`.
+- Open **`http://localhost:5173`** and click **Continue as Demo User** (or **Continue with Google** if OAuth is configured).
+- If you left SMTP blank, watch **Terminal 2** (`worker.js`) for clickable Ethereal email preview links on every test send.
+
+To stop the Docker containers later (while preserving your MongoDB data and Ollama model):
+
+```bash
+docker compose down
+```
 
 ---
 
@@ -247,7 +299,7 @@ On first boot:
 ### Auth & Profile (`/api/auth`, `/api/profile`)
 | Method | Endpoint | Auth | Description |
 | :--- | :--- | :--- | :--- |
-| `GET` | `/api/auth/google` | Public | Start Google OAuth 2.0 flow |
+| `GET` | `/api/auth/google/url` | Public | Generate Google OAuth 2.0 login URL |
 | `GET` | `/api/auth/google/callback` | Public | Encrypt OAuth tokens (`AES-256-GCM`), set `HttpOnly` JWT cookie |
 | `POST` | `/api/auth/demo` | Public | Start instant Demo User session |
 | `GET` | `/api/auth/me` | JWT | Fetch active session and profile facts |
@@ -271,8 +323,8 @@ On first boot:
 
 ## Testing Safety Locks, Follow-Ups & DLQ
 
-1. **Safe-Mode Test Send:** Draft an email for any founder and click **Send Test Email**. Check `TEST_RECIPIENT_EMAIL` (or `worker` logs for an Ethereal link) and confirm the subject starts with `[TEST - Intended for: founder@startup.in]`—nothing is ever sent to the founder's real domain.
-2. **Follow-Up Auto-Cancel:** Enable **Schedule automatic follow-up** with `DEMO_FAST_FOLLOWUP=true` (maps 3 days to ~30 seconds for testing). Send the email, then mark the row **Replied** in the Outreach Tracker before the timer hits; verify in `worker` logs that the follow-up is marked `CANCELLED` without sending.
+1. **Safe-Mode Test Send:** Draft an email for any founder and click **Send Test Email**. Check `TEST_RECIPIENT_EMAIL` (or Terminal 2 `worker.js` logs for an Ethereal link) and confirm the subject starts with `[TEST - Intended for: founder@startup.in]`. Nothing is sent to the founder's real domain.
+2. **Follow-Up Auto-Cancel:** Enable **Schedule automatic follow-up** with `DEMO_FAST_FOLLOWUP=true` (maps 3 days to ~30 seconds for testing). Send the email, then mark the row **Replied** in the Outreach Tracker before the timer hits. Verify in Terminal 2 (`worker.js`) that the follow-up is marked `CANCELLED` without sending.
 3. **Dead Letter Queue & Retry:** Set an invalid `SMTP_PASS` temporarily and trigger a send. After 3 exponential-backoff retries, the job moves to `email-dlq` and shows **Needs Attention** in the UI. Fix `SMTP_PASS` (or leave it blank for Ethereal) and click **Retry send** to watch it recover.
 
 ---
