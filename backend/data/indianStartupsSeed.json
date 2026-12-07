@@ -1,0 +1,1220 @@
+[
+  {
+    "name": "Razorpay",
+    "slug": "razorpay",
+    "domain": "razorpay.com",
+    "website": "https://razorpay.com",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Full-stack payments, business banking, and financial infrastructure powering millions of Indian businesses.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "razorpaysoftwareprivatelimited",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Core Payments", "location": "Bengaluru", "url": "https://razorpay.com/jobs", "source": "curated" },
+      { "title": "Software Engineering Intern — Distributed Systems", "location": "Bengaluru", "url": "https://razorpay.com/jobs", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Harshil Mathur",
+      "role": "Co-founder & CEO",
+      "bio": "Co-founded Razorpay after seeing how difficult online payments were for Indian developers. Deeply interested in high-throughput payment rails and developer ergonomics.",
+      "educationTags": ["IIT Roorkee"],
+      "pastCompanies": ["Schlumberger"],
+      "interestTags": ["FinTech", "Payments", "Distributed Systems", "Developer Tools", "Go"],
+      "city": "Bengaluru",
+      "inferredEmail": "harshil@razorpay.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Zerodha",
+    "slug": "zerodha",
+    "domain": "zerodha.com",
+    "website": "https://zerodha.com",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Bootstrapped retail brokerage and financial technology platform built on lean open-source engineering.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Systems Engineer — Go & PostgreSQL", "location": "Bengaluru", "url": "https://zerodha.tech", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Kailash Nadh",
+      "role": "CTO",
+      "bio": "Heads engineering at Zerodha and leads FOSS United. Obsessed with pragmatic engineering, PostgreSQL, Go, and keeping infrastructure radically simple.",
+      "educationTags": ["Middlesex University"],
+      "pastCompanies": ["Zerodha"],
+      "interestTags": ["Open Source", "PostgreSQL", "Go", "Distributed Systems", "FinTech"],
+      "city": "Bengaluru",
+      "inferredEmail": "kailash@zerodha.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Postman",
+    "slug": "postman",
+    "domain": "postman.com",
+    "website": "https://postman.com",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "API platform used by over 35 million developers worldwide to design, test, document, and collaborate on APIs.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "postman",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Software Engineer — API Runtime", "location": "Bengaluru", "url": "https://www.postman.com/company/careers", "source": "curated" },
+      { "title": "Full-Stack Intern — Developer Experience", "location": "Bengaluru", "url": "https://www.postman.com/company/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Abhinav Asthana",
+      "role": "Co-founder & CEO",
+      "bio": "Started Postman as a Chrome extension in Bengaluru to simplify API debugging. Passionate about developer tooling, Node.js, and software craftsmanship.",
+      "educationTags": ["BITS Pilani"],
+      "pastCompanies": ["Yahoo", "TeliportMe"],
+      "interestTags": ["Developer Tools", "Node.js", "API Infrastructure", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "abhinav@postman.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "BrowserStack",
+    "slug": "browserstack",
+    "domain": "browserstack.com",
+    "website": "https://browserstack.com",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "city": "Mumbai",
+    "description": "Cloud web and mobile testing infrastructure giving engineering teams instant access to real devices and browsers.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "browserstack",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Platform Engineer — Cloud Infrastructure", "location": "Mumbai", "url": "https://www.browserstack.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Ritesh Arora",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Bombay alumnus who co-founded BrowserStack to solve cross-browser testing. Focused on developer productivity and large-scale device cloud systems.",
+      "educationTags": ["IIT Bombay"],
+      "pastCompanies": ["Quark", "DownTown"],
+      "interestTags": ["Developer Tools", "Cloud Native", "Distributed Systems", "Infrastructure"],
+      "city": "Mumbai",
+      "inferredEmail": "ritesh@browserstack.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Sarvam AI",
+    "slug": "sarvam-ai",
+    "domain": "sarvam.ai",
+    "website": "https://sarvam.ai",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Full-stack generative AI platform building sovereign voice agents and Indic foundation models for India.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "ML Systems Engineer — Inference", "location": "Bengaluru", "url": "https://sarvam.ai/careers", "source": "curated" },
+      { "title": "Backend Engineer — Voice AI Pipeline", "location": "Bengaluru", "url": "https://sarvam.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Vivek Raghavan",
+      "role": "Co-founder",
+      "bio": "Former chief AI evangelist for AI4Bharat and Aadhaar architect. Building population-scale voice and multilingual AI infrastructure for Indian languages.",
+      "educationTags": ["IIT Delhi", "Carnegie Mellon University"],
+      "pastCompanies": ["UIDAI", "AI4Bharat"],
+      "interestTags": ["AI Infrastructure", "Voice AI", "LLMs", "Python", "Distributed Systems"],
+      "city": "Bengaluru",
+      "inferredEmail": "vivek@sarvam.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Krutrim",
+    "slug": "krutrim",
+    "domain": "olakrutrim.com",
+    "website": "https://chat.olakrutrim.com",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "India-first AI cloud, foundation models, and silicon initiative built to power multilingual AI workloads.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Distributed Training Engineer", "location": "Bengaluru", "url": "https://www.olakrutrim.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Bhavish Aggarwal",
+      "role": "Founder",
+      "bio": "IIT Bombay alumnus building India's AI compute stack and multilingual models across cloud and edge infrastructure.",
+      "educationTags": ["IIT Bombay"],
+      "pastCompanies": ["Microsoft Research", "Ola"],
+      "interestTags": ["AI Infrastructure", "LLMs", "Cloud Native", "Python"],
+      "city": "Bengaluru",
+      "inferredEmail": "bhavish@olakrutrim.com",
+      "emailConfidence": "CATCH_ALL"
+    }
+  },
+  {
+    "name": "Zepto",
+    "slug": "zepto",
+    "domain": "zeptonow.com",
+    "website": "https://zeptonow.com",
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "10-minute quick commerce network operating hyperlocal dark stores and real-time logistics across major Indian cities.",
+    "atsProvider": "lever",
+    "atsSlug": "zepto",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Dispatch & Routing", "location": "Bengaluru", "url": "https://www.zeptonow.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Aadit Palicha",
+      "role": "Co-founder & CEO",
+      "bio": "Co-founded Zepto at 19 to build ultra-fast urban logistics in India. Focused on execution speed, supply-chain algorithms, and consumer retention.",
+      "educationTags": ["Stanford University"],
+      "pastCompanies": ["Kiranakart"],
+      "interestTags": ["Consumer", "Logistics", "Backend Engineering", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "aadit@zeptonow.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Groww",
+    "slug": "groww",
+    "domain": "groww.in",
+    "website": "https://groww.in",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Simple, transparent investing platform for stocks, mutual funds, and ETFs trusted by crores of Indian retail investors.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Software Engineer — Trading Systems", "location": "Bengaluru", "url": "https://groww.in/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Lalit Keshre",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Bombay alumnus and former Flipkart product leader building accessible wealth creation products for India.",
+      "educationTags": ["IIT Bombay"],
+      "pastCompanies": ["Flipkart", "Eduflix"],
+      "interestTags": ["FinTech", "Product Engineering", "Consumer", "Distributed Systems"],
+      "city": "Bengaluru",
+      "inferredEmail": "lalit@groww.in",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "CRED",
+    "slug": "cred",
+    "domain": "cred.club",
+    "website": "https://cred.club",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "High-trust members-only financial platform rewarding creditworthy Indians with payments, credit, and commerce experiences.",
+    "atsProvider": "lever",
+    "atsSlug": "cred",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Ledger & Risk", "location": "Bengaluru", "url": "https://careers.cred.club", "source": "curated" },
+      { "title": "Frontend Engineer — Design Systems", "location": "Bengaluru", "url": "https://careers.cred.club", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Kunal Shah",
+      "role": "Founder & CEO",
+      "bio": "Previously founded FreeCharge. Deeply focused on trust-driven consumer products, design craft, and high-agency engineering culture.",
+      "educationTags": ["Wilson College Mumbai"],
+      "pastCompanies": ["FreeCharge", "Sequoia India"],
+      "interestTags": ["FinTech", "Consumer", "Product Engineering", "Payments"],
+      "city": "Bengaluru",
+      "inferredEmail": "kunal@cred.club",
+      "emailConfidence": "CATCH_ALL"
+    }
+  },
+  {
+    "name": "Hasura",
+    "slug": "hasura",
+    "domain": "hasura.io",
+    "website": "https://hasura.io",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Instant GraphQL and federated data access layer turning databases and APIs into unified, secure supergraphs.",
+    "atsProvider": "ashby",
+    "atsSlug": "hasura",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Systems Engineer — Query Compiler (Rust)", "location": "Bengaluru", "url": "https://hasura.io/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Tanmai Gopal",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras alumnus passionate about compilers, PostgreSQL, GraphQL, and helping developers ship data APIs in minutes instead of months.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["34Cross"],
+      "interestTags": ["Developer Tools", "GraphQL", "PostgreSQL", "Rust", "Open Source"],
+      "city": "Bengaluru",
+      "inferredEmail": "tanmai@hasura.io",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Appsmith",
+    "slug": "appsmith",
+    "domain": "appsmith.com",
+    "website": "https://appsmith.com",
+    "sector": "DevTools",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Open-source platform for developers to build internal apps, admin panels, and AI-enabled workflows rapidly.",
+    "atsProvider": "ashby",
+    "atsSlug": "appsmith",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Full-Stack Engineer — React & Node.js", "location": "Bengaluru", "url": "https://www.appsmith.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Abhishek Nayak",
+      "role": "Co-founder & CEO",
+      "bio": "NIT Surathkal alumnus building developer-first internal tooling with an active global open-source community.",
+      "educationTags": ["NIT Surathkal", "IIM Bangalore"],
+      "pastCompanies": ["Exotel", "Belong"],
+      "interestTags": ["Open Source", "Developer Tools", "React", "Node.js", "SaaS"],
+      "city": "Bengaluru",
+      "inferredEmail": "abhishek@appsmith.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "SuperTokens",
+    "slug": "supertokens",
+    "domain": "supertokens.com",
+    "website": "https://supertokens.com",
+    "sector": "DevTools",
+    "stage": "Seed",
+    "city": "Mumbai",
+    "description": "Open-source authentication and session management alternative to Auth0 built for developer control and security.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Founding Backend Engineer — Auth Core", "location": "Mumbai", "url": "https://supertokens.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Rishabh Poddar",
+      "role": "Co-founder & CTO",
+      "bio": "YC-backed founder focused on secure session architectures, open-source SDK ergonomics, and zero-lock-in identity infrastructure.",
+      "educationTags": ["University of Bath"],
+      "pastCompanies": ["SuperTokens"],
+      "interestTags": ["Security", "Open Source", "Developer Tools", "Node.js", "Backend Engineering"],
+      "city": "Mumbai",
+      "inferredEmail": "rishabh@supertokens.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "SigNoz",
+    "slug": "signoz",
+    "domain": "signoz.io",
+    "website": "https://signoz.io",
+    "sector": "DevTools",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "description": "Open-source OpenTelemetry-native observability platform combining logs, metrics, and traces on ClickHouse.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Distributed Systems Engineer — ClickHouse & Go", "location": "Bengaluru", "url": "https://signoz.io/careers", "source": "curated" },
+      { "title": "Engineering Intern — Observability UI", "location": "Bengaluru", "url": "https://signoz.io/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Pranay Prateek",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras alumnus building a developer-loved open-source alternative to Datadog on top of OpenTelemetry and ClickHouse.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["Microsoft", "Piramal"],
+      "interestTags": ["Observability", "Open Source", "Distributed Systems", "Go", "Developer Tools"],
+      "city": "Bengaluru",
+      "inferredEmail": "pranay@signoz.io",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Sprinto",
+    "slug": "sprinto",
+    "domain": "sprinto.com",
+    "website": "https://sprinto.com",
+    "sector": "SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Automated security compliance platform helping cloud-native SaaS companies pass SOC 2, ISO 27001, and GDPR effortlessly.",
+    "atsProvider": "lever",
+    "atsSlug": "sprinto",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Cloud Security Integrations", "location": "Bengaluru", "url": "https://sprinto.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Girish Redekar",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Bombay alumnus and repeat founder (previously Recruiterbox). Focused on automated cloud security workflows for global SaaS teams.",
+      "educationTags": ["IIT Bombay"],
+      "pastCompanies": ["Recruiterbox", "McKinsey"],
+      "interestTags": ["Security", "SaaS", "Cloud Native", "Node.js", "PostgreSQL"],
+      "city": "Bengaluru",
+      "inferredEmail": "girish@sprinto.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Toplyne",
+    "slug": "toplyne",
+    "domain": "toplyne.io",
+    "website": "https://toplyne.io",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Behavioral AI platform turning product-usage signals into high-conversion pipeline for global SaaS and consumer teams.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "ML Engineer — Real-Time Scoring", "location": "Bengaluru", "url": "https://toplyne.io/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Rishen Kapoor",
+      "role": "Co-founder & CEO",
+      "bio": "Former Sequoia India investor building applied machine learning products that bridge product telemetry with revenue execution.",
+      "educationTags": ["IIM Bangalore", "SRCC Delhi"],
+      "pastCompanies": ["Sequoia India", "Bain & Company"],
+      "interestTags": ["AI Infrastructure", "Data Engineering", "SaaS", "Python"],
+      "city": "Bengaluru",
+      "inferredEmail": "rishen@toplyne.io",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Atomicwork",
+    "slug": "atomicwork",
+    "domain": "atomicwork.com",
+    "website": "https://atomicwork.com",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Agentic AI service management platform automating IT support and employee workflows inside Slack and Teams.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "AI Engineer — Agent Workflows", "location": "Bengaluru", "url": "https://atomicwork.com/careers", "source": "curated" },
+      { "title": "Backend Engineer — Node.js & Postgres", "location": "Bengaluru", "url": "https://atomicwork.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Vijay Rayapati",
+      "role": "Co-founder & CEO",
+      "bio": "Repeat enterprise SaaS founder (previously Minjar, acquired by Nutanix). Building modern AI-native IT workflows.",
+      "educationTags": ["Andhra University"],
+      "pastCompanies": ["Nutanix", "Minjar", "Freshworks"],
+      "interestTags": ["AI Infrastructure", "SaaS", "LLMs", "Cloud Native"],
+      "city": "Bengaluru",
+      "inferredEmail": "vijay@atomicwork.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Composio",
+    "slug": "composio",
+    "domain": "composio.dev",
+    "website": "https://composio.dev",
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "description": "Integration and tool-calling layer enabling AI agents to reliably authenticate and take action across 250+ developer and SaaS apps.",
+    "atsProvider": "ashby",
+    "atsSlug": "composio",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Founding Systems Engineer — Agent Runtime", "location": "Bengaluru", "url": "https://composio.dev/careers", "source": "curated" },
+      { "title": "Backend Intern — Python & Node.js", "location": "Bengaluru", "url": "https://composio.dev/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Soham Ganatra",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Bombay alumnus building the action layer for autonomous AI agents. Loves shipping fast with lean, deeply technical engineers.",
+      "educationTags": ["IIT Bombay"],
+      "pastCompanies": ["Rubrik", "Cohesity"],
+      "interestTags": ["AI Infrastructure", "Developer Tools", "LLMs", "Open Source", "Python"],
+      "city": "Bengaluru",
+      "inferredEmail": "soham@composio.dev",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "LimeChat",
+    "slug": "limechat",
+    "domain": "limechat.ai",
+    "website": "https://limechat.ai",
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Bengaluru",
+    "description": "Conversational AI support and WhatsApp commerce automation built for high-growth Indian D2C brands.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Full-Stack Engineer — Conversational AI", "location": "Bengaluru", "url": "https://limechat.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Nikhil Gupta",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Delhi alumnus building practical LLM automation for e-commerce support and WhatsApp retention.",
+      "educationTags": ["IIT Delhi"],
+      "pastCompanies": ["BCG"],
+      "interestTags": ["LLMs", "SaaS", "Consumer", "Node.js"],
+      "city": "Bengaluru",
+      "inferredEmail": "nikhil@limechat.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Neysa",
+    "slug": "neysa",
+    "domain": "neysa.ai",
+    "website": "https://neysa.ai",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "description": "AI acceleration cloud offering managed GPU clusters, observability, and network security for enterprise AI workloads.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "microsoft-365",
+    "openRoles": [
+      { "title": "Infrastructure Engineer — Kubernetes & GPUs", "location": "Mumbai", "url": "https://neysa.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Sharad Sanghi",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Bombay alumnus and founder of Netmagic. Building sovereign GPU cloud and AI networking infrastructure from Mumbai.",
+      "educationTags": ["IIT Bombay", "Columbia University"],
+      "pastCompanies": ["Netmagic", "NTT"],
+      "interestTags": ["AI Infrastructure", "Cloud Native", "Kubernetes", "Distributed Systems"],
+      "city": "Mumbai",
+      "inferredEmail": "sharad@neysa.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Soket AI",
+    "slug": "soket-ai",
+    "domain": "soket.ai",
+    "website": "https://soket.ai",
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Delhi NCR",
+    "description": "Research-driven AI lab building multilingual Indic language models and efficient inference architectures.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Research Engineer — Tokenization & Pretraining", "location": "Delhi NCR", "url": "https://soket.ai", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Abhishek Upperwal",
+      "role": "Founder & CEO",
+      "bio": "Systems and ML researcher working on open-weight foundation models optimized for Indian languages and low-latency deployment.",
+      "educationTags": ["IIT Kanpur"],
+      "pastCompanies": ["IISc"],
+      "interestTags": ["LLMs", "PyTorch", "AI Infrastructure", "Open Source"],
+      "city": "Delhi NCR",
+      "inferredEmail": "abhishek@soket.ai",
+      "emailConfidence": "PATTERN_INFERRED"
+    }
+  },
+  {
+    "name": "Gnani.ai",
+    "slug": "gnani-ai",
+    "domain": "gnani.ai",
+    "website": "https://gnani.ai",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "Voice-first generative AI platform handling multilingual customer support and speech analytics at enterprise scale.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Speech ML Engineer", "location": "Bengaluru", "url": "https://gnani.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Ganesh Gopalan",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras and IIM Bangalore alumnus building real-time multilingual voice AI engines for banking and telecom.",
+      "educationTags": ["IIT Madras", "IIM Bangalore"],
+      "pastCompanies": ["Texas Instruments"],
+      "interestTags": ["Voice AI", "LLMs", "Python", "AI Infrastructure"],
+      "city": "Bengaluru",
+      "inferredEmail": "ganesh@gnani.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "KissanAI",
+    "slug": "kissanai",
+    "domain": "kissan.ai",
+    "website": "https://kissan.ai",
+    "sector": "AI",
+    "stage": "Seed",
+    "city": "Pune",
+    "description": "Multilingual voice-first generative AI copilot bringing agronomy guidance and market intelligence to Indian farmers.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [],
+    "founder": {
+      "name": "Pratik Desai",
+      "role": "Founder",
+      "bio": "AI researcher and serial founder applying compact multilingual models to real-world agricultural workflows across rural India.",
+      "educationTags": ["UMBC"],
+      "pastCompanies": ["KissanAI"],
+      "interestTags": ["Voice AI", "LLMs", "Open Source", "Python"],
+      "city": "Pune",
+      "inferredEmail": "pratik@kissan.ai",
+      "emailConfidence": "PATTERN_INFERRED"
+    }
+  },
+  {
+    "name": "Qure.ai",
+    "slug": "qure-ai",
+    "domain": "qure.ai",
+    "website": "https://qure.ai",
+    "sector": "AI",
+    "stage": "Growth",
+    "city": "Mumbai",
+    "description": "Clinical deep-learning platform interpreting radiology scans in seconds across 90+ countries.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "qureai",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Clinical Data Pipelines", "location": "Mumbai", "url": "https://qure.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Prashant Warier",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Delhi alumnus applying computer vision and medical AI to make early TB and stroke detection accessible globally.",
+      "educationTags": ["IIT Delhi", "Georgia Tech"],
+      "pastCompanies": ["Fractal Analytics"],
+      "interestTags": ["AI Infrastructure", "Python", "PyTorch", "Data Engineering"],
+      "city": "Mumbai",
+      "inferredEmail": "prashant@qure.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Setu",
+    "slug": "setu",
+    "domain": "setu.co",
+    "website": "https://setu.co",
+    "sector": "FinTech",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "API infrastructure for UPI, Account Aggregator, BBPS, and embedded finance across India's digital public infrastructure.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Account Aggregator APIs", "location": "Bengaluru", "url": "https://setu.co/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Sahil Kini",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras alumnus and India Stack contributor building clean, developer-friendly financial APIs.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["Aspada", "iSPIRT"],
+      "interestTags": ["FinTech", "Payments", "Developer Tools", "Go", "PostgreSQL"],
+      "city": "Bengaluru",
+      "inferredEmail": "sahil@setu.co",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Juspay",
+    "slug": "juspay",
+    "domain": "juspay.in",
+    "website": "https://juspay.in",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "High-reliability payments orchestration and open-source checkout infrastructure processing over 175 million daily transactions.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Systems Engineer — Rust (Hyperswitch)", "location": "Bengaluru", "url": "https://juspay.in/careers", "source": "curated" },
+      { "title": "Functional Programming Intern", "location": "Bengaluru", "url": "https://juspay.in/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Vimal Kumar",
+      "role": "Co-founder & CEO",
+      "bio": "Builds ultra-reliable payments engines using Rust and functional programming. Passionate about open-source financial rails like Hyperswitch.",
+      "educationTags": ["SSN College of Engineering"],
+      "pastCompanies": ["Amazon"],
+      "interestTags": ["Rust", "FinTech", "Payments", "Open Source", "Distributed Systems"],
+      "city": "Bengaluru",
+      "inferredEmail": "vimal@juspay.in",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Cashfree Payments",
+    "slug": "cashfree",
+    "domain": "cashfree.com",
+    "website": "https://cashfree.com",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Instant payouts, payment gateway, and identity verification APIs built for Indian internet businesses.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Payouts Engine", "location": "Bengaluru", "url": "https://www.cashfree.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Akash Sinha",
+      "role": "Co-founder & CEO",
+      "bio": "IIIT Hyderabad alumnus who previously engineered banking systems at BankBazaar and Amazon. Focused on real-time settlement infrastructure.",
+      "educationTags": ["IIIT Hyderabad"],
+      "pastCompanies": ["Amazon", "BankBazaar"],
+      "interestTags": ["FinTech", "Payments", "Distributed Systems", "Backend Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "akash@cashfree.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Slice",
+    "slug": "slice",
+    "domain": "sliceit.com",
+    "website": "https://sliceit.com",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Modern consumer banking and UPI payments experience designed for young Indians.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Core Banking", "location": "Bengaluru", "url": "https://sliceit.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Rajan Bajaj",
+      "role": "Founder & CEO",
+      "bio": "IIT Kharagpur alumnus reimagining consumer credit and everyday banking with a clean, mobile-first product philosophy.",
+      "educationTags": ["IIT Kharagpur"],
+      "pastCompanies": ["Flipkart"],
+      "interestTags": ["FinTech", "Consumer", "Payments", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "rajan@sliceit.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Jupiter",
+    "slug": "jupiter",
+    "domain": "jupiter.money",
+    "website": "https://jupiter.money",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Digital banking and personal finance app helping salaried Indians track spending, save automatically, and invest clearly.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [],
+    "founder": {
+      "name": "Jitendra Gupta",
+      "role": "Founder & CEO",
+      "bio": "Repeat FinTech entrepreneur (previously founded Citrus Pay) focused on transparent, design-led digital banking.",
+      "educationTags": ["Sydenham College Mumbai"],
+      "pastCompanies": ["Citrus Pay", "PayU"],
+      "interestTags": ["FinTech", "Consumer", "Payments", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "jitendra@jupiter.money",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Fi Money",
+    "slug": "fi-money",
+    "domain": "fi.money",
+    "website": "https://fi.money",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Smart financial app built by former Google Pay leaders combining savings, automated rules, and wealth tracking.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Software Engineer — Financial Core", "location": "Bengaluru", "url": "https://fi.money/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Sujith Narayanan",
+      "role": "Co-founder & CEO",
+      "bio": "Previously co-led Google Pay (Tez) in India. Passionate about crisp consumer UX and dependable banking rails.",
+      "educationTags": ["IIM Bangalore"],
+      "pastCompanies": ["Google"],
+      "interestTags": ["FinTech", "Payments", "Product Engineering", "Consumer"],
+      "city": "Bengaluru",
+      "inferredEmail": "sujith@fi.money",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Smallcase",
+    "slug": "smallcase",
+    "domain": "smallcase.com",
+    "website": "https://smallcase.com",
+    "sector": "FinTech",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Model-portfolio investing ecosystem connecting retail investors, brokers, and SEBI-registered research advisors.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Full-Stack Engineer — Broker APIs", "location": "Bengaluru", "url": "https://smallcase.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Vasanth Kamath",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Kharagpur alumnus building modern capital-markets infrastructure and clean investing tools for India.",
+      "educationTags": ["IIT Kharagpur"],
+      "pastCompanies": ["Smallcase"],
+      "interestTags": ["FinTech", "Node.js", "React", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "vasanth@smallcase.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Chargebee",
+    "slug": "chargebee",
+    "domain": "chargebee.com",
+    "website": "https://chargebee.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Chennai",
+    "description": "Subscription billing and revenue operations infrastructure serving thousands of recurring-revenue SaaS businesses globally.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "chargebee",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Software Engineer — Billing Engine", "location": "Chennai", "url": "https://www.chargebee.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Krish Subramanian",
+      "role": "Co-founder & CEO",
+      "bio": "Built Chargebee from Chennai into a global SaaS leader. Deeply supportive of early SaaS builders and clean billing architecture.",
+      "educationTags": ["Bharathidasan University"],
+      "pastCompanies": ["Zoho", "TCS"],
+      "interestTags": ["SaaS", "FinTech", "Payments", "Distributed Systems"],
+      "city": "Chennai",
+      "inferredEmail": "krish@chargebee.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Freshworks",
+    "slug": "freshworks",
+    "domain": "freshworks.com",
+    "website": "https://freshworks.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Chennai",
+    "description": "Global customer experience and IT service management SaaS suite born in Chennai and listed on Nasdaq.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Software Engineer — Platform Core", "location": "Chennai", "url": "https://www.freshworks.com/company/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Girish Mathrubootham",
+      "role": "Founder & Executive Chairman",
+      "bio": "Pioneered Indian global SaaS from Chennai and mentors hundreds of SaaS founders through SaaSBOOMi.",
+      "educationTags": ["SASTRA University"],
+      "pastCompanies": ["Zoho"],
+      "interestTags": ["SaaS", "Product Engineering", "Cloud Native"],
+      "city": "Chennai",
+      "inferredEmail": "girish@freshworks.com",
+      "emailConfidence": "CATCH_ALL"
+    }
+  },
+  {
+    "name": "Druva",
+    "slug": "druva",
+    "domain": "druva.com",
+    "website": "https://druva.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Pune",
+    "description": "Cloud-native data resiliency and ransomware recovery platform built natively on AWS for global enterprises.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "druva",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Distributed Storage Engineer", "location": "Pune", "url": "https://www.druva.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Jaspreet Singh",
+      "role": "Founder & CEO",
+      "bio": "IIT Guwahati alumnus who built Druva from Pune into a cloud data protection leader. Passionate about distributed storage and security.",
+      "educationTags": ["IIT Guwahati"],
+      "pastCompanies": ["Veritas", "Ensim"],
+      "interestTags": ["Security", "Cloud Native", "Distributed Systems", "SaaS"],
+      "city": "Pune",
+      "inferredEmail": "jaspreet@druva.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Wingify",
+    "slug": "wingify",
+    "domain": "wingify.com",
+    "website": "https://vwo.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "description": "Creators of VWO, the global A/B testing, experimentation, and conversion optimization platform bootstrapped out of Delhi.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Full-Stack Engineer — Experimentation SDKs", "location": "Delhi NCR", "url": "https://wingify.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Paras Chopra",
+      "role": "Founder",
+      "bio": "NSUT Delhi alumnus and deep writer on curiosity, AI research, and bootstrapped SaaS craftsmanship.",
+      "educationTags": ["NSUT"],
+      "pastCompanies": ["Wingify"],
+      "interestTags": ["SaaS", "AI Infrastructure", "Product Engineering", "Developer Tools"],
+      "city": "Delhi NCR",
+      "inferredEmail": "paras@wingify.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Testsigma",
+    "slug": "testsigma",
+    "domain": "testsigma.com",
+    "website": "https://testsigma.com",
+    "sector": "DevTools",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "AI-assisted low-code and open-source test automation platform for web, mobile, and API engineering teams.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Test Execution Cloud", "location": "Bengaluru", "url": "https://testsigma.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Rukmangada Kandyala",
+      "role": "Founder & CEO",
+      "bio": "Building resilient end-to-end testing infrastructure that cuts QA maintenance overhead for fast-moving product teams.",
+      "educationTags": ["JNTU Hyderabad"],
+      "pastCompanies": ["Oracle"],
+      "interestTags": ["Developer Tools", "Open Source", "SaaS", "Backend Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "ruk@testsigma.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "LambdaTest",
+    "slug": "lambdatest",
+    "domain": "lambdatest.com",
+    "website": "https://lambdatest.com",
+    "sector": "DevTools",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "description": "Cloud test orchestration and real-device execution grid helping developers run Selenium, Playwright, and Cypress tests at scale.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Systems Engineer — Go & Docker Orchestration", "location": "Delhi NCR", "url": "https://www.lambdatest.com/career", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Asad Khan",
+      "role": "Co-founder & CEO",
+      "bio": "Building fast, reliable cloud browser orchestration out of Noida for over two million developers worldwide.",
+      "educationTags": ["Jamia Millia Islamia"],
+      "pastCompanies": ["360logica"],
+      "interestTags": ["Developer Tools", "Docker", "Kubernetes", "Cloud Native", "Go"],
+      "city": "Delhi NCR",
+      "inferredEmail": "asad@lambdatest.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "DevRev",
+    "slug": "devrev",
+    "domain": "devrev.ai",
+    "website": "https://devrev.ai",
+    "sector": "SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "description": "AI-native workspace uniting customer support, product telemetry, and developer issue tracking in a single knowledge graph.",
+    "atsProvider": "greenhouse",
+    "atsSlug": "devrev",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Member of Technical Staff — Knowledge Graph", "location": "Bengaluru", "url": "https://devrev.ai/careers", "source": "curated" },
+      { "title": "Software Engineering Intern — AI Search", "location": "Bengaluru", "url": "https://devrev.ai/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Dheeraj Pandey",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Kanpur alumnus and co-founder of Nutanix. Building design-forward enterprise software where support and engineering share one system.",
+      "educationTags": ["IIT Kanpur", "UT Austin"],
+      "pastCompanies": ["Nutanix", "Oracle"],
+      "interestTags": ["SaaS", "AI Infrastructure", "Distributed Systems", "Developer Tools"],
+      "city": "Bengaluru",
+      "inferredEmail": "dheeraj@devrev.ai",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Atlan",
+    "slug": "atlan",
+    "domain": "atlan.com",
+    "website": "https://atlan.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "description": "Active metadata control plane helping modern data teams discover, govern, and trust datasets and AI pipelines.",
+    "atsProvider": "ashby",
+    "atsSlug": "atlan",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — Metadata Graph", "location": "Delhi NCR", "url": "https://atlan.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Prukalpa Sankar",
+      "role": "Co-founder",
+      "bio": "Started in data-for-good with SocialCops before building Atlan into a category-defining active metadata workspace.",
+      "educationTags": ["NTU Singapore"],
+      "pastCompanies": ["SocialCops", "Goldman Sachs"],
+      "interestTags": ["Data Engineering", "SaaS", "AI Infrastructure", "Product Engineering"],
+      "city": "Delhi NCR",
+      "inferredEmail": "prukalpa@atlan.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Rocketlane",
+    "slug": "rocketlane",
+    "domain": "rocketlane.com",
+    "website": "https://rocketlane.com",
+    "sector": "SaaS",
+    "stage": "Series A",
+    "city": "Chennai",
+    "description": "Purpose-built customer onboarding and professional services automation platform for B2B SaaS teams.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Product Engineer — React & Node.js", "location": "Chennai", "url": "https://www.rocketlane.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Srikrishnan Ganesan",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras alumnus and repeat founder (previously Konotor, acquired by Freshworks). Obsessed with calm B2B product design.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["Freshworks", "Konotor"],
+      "interestTags": ["SaaS", "Product Engineering", "React", "Node.js"],
+      "city": "Chennai",
+      "inferredEmail": "sri@rocketlane.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Swiggy",
+    "slug": "swiggy",
+    "domain": "swiggy.in",
+    "website": "https://swiggy.com",
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "On-demand food delivery and Instamart quick-commerce platform built on real-time logistics optimization.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "SDE-1 — Real-Time Fulfillment", "location": "Bengaluru", "url": "https://careers.swiggy.com", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Sriharsha Majety",
+      "role": "Co-founder & CEO",
+      "bio": "BITS Pilani and IIM Calcutta alumnus who built India's largest hyperlocal delivery network from Koramangala.",
+      "educationTags": ["BITS Pilani", "IIM Calcutta"],
+      "pastCompanies": ["Bundl"],
+      "interestTags": ["Consumer", "Distributed Systems", "Logistics", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "harsha@swiggy.in",
+      "emailConfidence": "CATCH_ALL"
+    }
+  },
+  {
+    "name": "Zomato",
+    "slug": "zomato",
+    "domain": "zomato.com",
+    "website": "https://zomato.com",
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "description": "Consumer internet group spanning restaurant discovery, food delivery, Blinkit quick commerce, and District.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Backend Engineer — High-Scale Systems", "location": "Delhi NCR", "url": "https://www.zomato.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Deepinder Goyal",
+      "role": "Founder & CEO",
+      "bio": "IIT Delhi alumnus building high-velocity consumer logistics and dining businesses from Gurugram.",
+      "educationTags": ["IIT Delhi"],
+      "pastCompanies": ["Bain & Company"],
+      "interestTags": ["Consumer", "Product Engineering", "Logistics", "Backend Engineering"],
+      "city": "Delhi NCR",
+      "inferredEmail": "deepinder@zomato.com",
+      "emailConfidence": "CATCH_ALL"
+    }
+  },
+  {
+    "name": "Lenskart",
+    "slug": "lenskart",
+    "domain": "lenskart.com",
+    "website": "https://lenskart.com",
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Delhi NCR",
+    "description": "Omnichannel eyewear brand combining automated robotic manufacturing, 3D try-on tech, and 2,000+ retail stores.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [],
+    "founder": {
+      "name": "Peyush Bansal",
+      "role": "Co-founder & CEO",
+      "bio": "Former Microsoft engineer who vertically integrated eyewear design, precision optics manufacturing, and digital retail.",
+      "educationTags": ["McGill University", "IIM Bangalore"],
+      "pastCompanies": ["Microsoft"],
+      "interestTags": ["Consumer", "Product Engineering", "AI Infrastructure"],
+      "city": "Delhi NCR",
+      "inferredEmail": "peyush@lenskart.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Ather Energy",
+    "slug": "ather-energy",
+    "domain": "atherenergy.com",
+    "website": "https://atherenergy.com",
+    "sector": "Consumer",
+    "stage": "Growth",
+    "city": "Bengaluru",
+    "description": "Connected electric two-wheeler manufacturer engineering battery packs, vehicle OS, and fast-charging grids in-house.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Embedded & Cloud Telemetry Engineer", "location": "Bengaluru", "url": "https://www.atherenergy.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Tarun Mehta",
+      "role": "Co-founder & CEO",
+      "bio": "IIT Madras alumnus building vertically integrated electric vehicles and connected scooter software in Bengaluru.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["Ashok Leyland"],
+      "interestTags": ["Consumer", "Distributed Systems", "Data Engineering", "Product Engineering"],
+      "city": "Bengaluru",
+      "inferredEmail": "tarun@atherenergy.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Wadhwani AI",
+    "slug": "wadhwani-ai",
+    "domain": "wadhwaniai.org",
+    "website": "https://wadhwaniai.org",
+    "sector": "AI",
+    "stage": "Series A",
+    "city": "Mumbai",
+    "description": "Applied AI research institute deploying public-health, agriculture, and education models across India.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "google-workspace",
+    "openRoles": [
+      { "title": "Applied ML Engineer — Health & Agri", "location": "Mumbai", "url": "https://www.wadhwaniai.org/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Shekar Sivasubramanian",
+      "role": "CEO",
+      "bio": "IIT Madras alumnus building field-tested AI products deployed with state governments and public health workers.",
+      "educationTags": ["IIT Madras"],
+      "pastCompanies": ["Amazon"],
+      "interestTags": ["AI Infrastructure", "Python", "PyTorch", "Data Engineering"],
+      "city": "Mumbai",
+      "inferredEmail": "shekar@wadhwaniai.org",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  },
+  {
+    "name": "Zoho",
+    "slug": "zoho",
+    "domain": "zohocorp.com",
+    "website": "https://zoho.com",
+    "sector": "SaaS",
+    "stage": "Growth",
+    "city": "Chennai",
+    "description": "Bootstrapped global suite of 55+ cloud business applications built with deep vertical ownership from database to UI.",
+    "atsProvider": "",
+    "atsSlug": "",
+    "mailProvider": "other",
+    "openRoles": [
+      { "title": "Member Technical Staff — Systems & C++", "location": "Chennai", "url": "https://www.zoho.com/careers", "source": "curated" }
+    ],
+    "founder": {
+      "name": "Sridhar Vembu",
+      "role": "Co-founder & Chief Scientist",
+      "bio": "IIT Madras and Princeton alumnus championing long-term R&D, rural engineering hubs, and self-reliant deep software.",
+      "educationTags": ["IIT Madras", "Princeton University"],
+      "pastCompanies": ["Qualcomm"],
+      "interestTags": ["SaaS", "Distributed Systems", "Backend Engineering", "Security"],
+      "city": "Chennai",
+      "inferredEmail": "sridhar@zohocorp.com",
+      "emailConfidence": "VERIFIED_MX"
+    }
+  }
+]

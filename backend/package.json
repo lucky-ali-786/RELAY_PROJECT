@@ -1,0 +1,30 @@
+{
+  "name": "relay-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "worker": "node src/worker.js",
+    "seed": "node scripts/seedStartups.js",
+    "seed:enrich": "node scripts/seedStartups.js --enrich",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bullmq": "^6.7.12",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "ioredis": "^6.1.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.3",
+    "pdf-parse": "^2.4.5",
+    "sanitize-html": "^2.18.2",
+    "zod": "^4.6.7"
+  }
+}
